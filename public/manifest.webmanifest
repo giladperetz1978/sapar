@@ -1,0 +1,27 @@
+{
+  "name": "SaparCut - חיפוש וקביעת תורים",
+  "short_name": "SaparCut",
+  "description": "פלטפורמת חיפוש וקביעת תורים לשירותי יופי וטיפוח.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090514",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
